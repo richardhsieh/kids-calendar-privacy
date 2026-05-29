@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>隱私權政策 — 兒童可愛日曆</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Segoe UI', 'PingFang TC', 'Noto Sans TC', Arial, sans-serif;
+            background: #FFF3F9;
+            color: #333;
+            line-height: 1.8;
+            padding: 24px 16px;
+        }
+        .container {
+            max-width: 820px;
+            margin: 0 auto;
+            background: #FFFFFF;
+            border-radius: 20px;
+            padding: 40px 48px;
+            box-shadow: 0 4px 24px rgba(255,128,171,0.12);
+        }
+        header {
+            text-align: center;
+            padding-bottom: 28px;
+            border-bottom: 3px solid #FF80AB;
+            margin-bottom: 32px;
+        }
+        header .emoji { font-size: 64px; display: block; margin-bottom: 8px; }
+        h1 {
+            font-size: 28px;
+            color: #7B1FA2;
+            margin-bottom: 6px;
+        }
+        .subtitle {
+            color: #CE93D8;
+            font-size: 14px;
+        }
+        h2 {
+            font-size: 18px;
+            color: #9C27B0;
+            margin: 28px 0 10px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        h2::after {
+            content: '';
+            flex: 1;
+            height: 1px;
+            background: #F3E5F5;
+            margin-left: 8px;
+        }
+        p { margin-bottom: 12px; color: #555; font-size: 15px; }
+        ul {
+            margin: 8px 0 12px 20px;
+            color: #555;
+            font-size: 15px;
+        }
+        ul li { margin-bottom: 6px; }
+        .card {
+            background: #F3E5F5;
+            border-left: 4px solid #CE93D8;
+            border-radius: 8px;
+            padding: 14px 18px;
+            margin: 12px 0;
+            font-size: 15px;
+            color: #555;
+        }
+        .highlight {
+            background: #FFF8E1;
+            border-left: 4px solid #FFD740;
+            border-radius: 8px;
+            padding: 14px 18px;
+            margin: 12px 0;
+            font-size: 15px;
+            color: #555;
+        }
+        a { color: #9C27B0; }
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 24px;
+            border-top: 1px solid #F3E5F5;
+            color: #CE93D8;
+            font-size: 13px;
+        }
+        @media (max-width: 600px) {
+            .container { padding: 24px 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+
+    <header>
+        <span class="emoji">🦄</span>
+        <h1>兒童可愛日曆</h1>
+        <p class="subtitle">隱私權政策 &nbsp;|&nbsp; Privacy Policy</p>
+        <p class="subtitle">生效日期：2025 年 5 月 1 日</p>
+    </header>
+
+    <!-- 1. Introduction -->
+    <h2>📋 介紹</h2>
+    <p>
+        感謝您使用「兒童可愛日曆」（以下簡稱「本應用程式」）。本應用程式是為兒童設計的平板日曆，
+        提供時鐘、日曆、主題背景及番茄計時器等功能，以可愛、友善的介面幫助兒童認識時間。
+    </p>
+    <p>
+        本政策說明我們如何處理使用者的資訊。請您在使用本應用程式前詳細閱讀。
+    </p>
+
+    <!-- 2. Information We Collect -->
+    <h2>📦 我們收集的資訊</h2>
+    <div class="card">
+        ✅ 本應用程式<strong>不收集任何個人識別資訊</strong>，不要求使用者登入、不傳送資料至伺服器。
+    </div>
+    <p>本應用程式在您的裝置<strong>本地端</strong>儲存以下設定資料：</p>
+    <ul>
+        <li>顯示設定（12/24 小時制、顯示秒數等）</li>
+        <li>背景主題選擇</li>
+        <li>自訂背景圖片（儲存於應用程式私有目錄）</li>
+        <li>番茄計時器設定（工作時間、休息時間）</li>
+        <li>家長 PIN 碼（以 SHA-256 雜湊後儲存，原始密碼不被儲存）</li>
+    </ul>
+    <p>上述資料僅儲存於裝置本機，不會上傳至任何外部伺服器。</p>
+
+    <!-- 3. Internet Usage -->
+    <h2>🌐 網際網路使用</h2>
+    <p>
+        本應用程式擁有網際網路存取權限，<strong>僅限於</strong>以下用途：
+    </p>
+    <ul>
+        <li>透過 Google 圖片搜尋功能，讓家長為應用程式背景選擇圖片</li>
+    </ul>
+    <div class="highlight">
+        ⚠️ 網路搜尋功能需要家長主動操作，不會自動存取網路或傳送任何個人資訊。
+        Google 圖片搜尋受 Google 自身的隱私權政策約束。
+    </div>
+    <p>
+        除上述用途外，本應用程式<strong>不會</strong>在背景連線網路或傳送任何資料。
+    </p>
+
+    <!-- 4. Local Storage -->
+    <h2>💾 本地儲存</h2>
+    <p>所有使用者偏好設定均透過 Android SharedPreferences 儲存於裝置本機。自訂背景圖片儲存於應用程式的私有內部儲存空間，其他應用程式無法存取。</p>
+
+    <!-- 5. Children's Privacy -->
+    <h2>👧 兒童隱私保護</h2>
+    <div class="card">
+        本應用程式專為兒童設計，完全遵循兒童線上隱私保護法規（COPPA）。
+    </div>
+    <ul>
+        <li>本應用程式不向 13 歲以下兒童收集任何個人資訊</li>
+        <li>不顯示廣告，不追蹤使用行為</li>
+        <li>不建立使用者帳號，不要求任何個人資訊</li>
+        <li>家長可設定 PIN 碼管理應用程式設定，確保兒童安全使用</li>
+    </ul>
+
+    <!-- 6. Third-party Services -->
+    <h2>🔗 第三方服務</h2>
+    <p>本應用程式使用以下第三方函式庫：</p>
+    <ul>
+        <li><strong>Glide</strong>（圖片載入）— 在裝置本機運作，不傳送資料至外部</li>
+        <li><strong>Google Images</strong>（WebView 搜尋）— 僅在家長主動使用搜尋功能時連線，受 <a href="https://policies.google.com/privacy" target="_blank">Google 隱私權政策</a>約束</li>
+    </ul>
+
+    <!-- 7. Permissions -->
+    <h2>🔐 應用程式權限</h2>
+    <ul>
+        <li><strong>INTERNET</strong> — Google 圖片搜尋功能</li>
+        <li><strong>VIBRATE</strong> — 番茄計時器結束時的震動提醒</li>
+        <li><strong>READ_MEDIA_IMAGES</strong> — 從相簿選擇背景圖片</li>
+    </ul>
+
+    <!-- 8. Data Security -->
+    <h2>🛡️ 資料安全</h2>
+    <p>
+        家長 PIN 碼以 SHA-256 雜湊方式儲存，即使裝置遭到存取，原始密碼也無法被還原。
+        所有資料均儲存於 Android 應用程式的私有儲存空間，受系統沙箱保護。
+    </p>
+
+    <!-- 9. Policy Changes -->
+    <h2>📝 政策變更</h2>
+    <p>
+        若本隱私權政策有所變更，我們將更新本頁面上的日期。重大變更將在應用程式更新說明中通知。
+        建議您定期檢視本政策。
+    </p>
+
+    <!-- 10. Contact -->
+    <h2>📧 聯絡我們</h2>
+    <p>如您對本隱私權政策有任何疑問，歡迎透過電子郵件聯絡：</p>
+    <div class="card">
+        📮 <a href="mailto:richardhsieh2k@gmail.com">richardhsieh2k@gmail.com</a>
+    </div>
+
+    <footer>
+        <p>🦄 兒童可愛日曆 &copy; 2025 &nbsp;|&nbsp; 本政策以中文為主，如有疑義以中文版本為準。</p>
+    </footer>
+
+</div>
+</body>
+</html>
